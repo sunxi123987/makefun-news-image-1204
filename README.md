@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/sunxi123987/makefun-news-image-1204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/sunxi123987/makefun-news-image-1204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 # World news of Friday 4 December 2026, in one image
 
 A program that draws a 1024x1024 newspaper-style front page summing up
@@ -23,7 +27,7 @@ This writes `out/entry.png` (1024x1024 PNG, under 1 MiB).
 
 ## Entry
 
-Built for the make.fun competition `news-image-20261204` (sum up
+Built for the [make.fun news-image-20261204 bounty](https://make.fun/bounty/news-image-20261204) (sum up
 4 December's world news in one image). The seven stories, with sources:
 
 1. Trump envoys meet Europe's advisers as Rubio warns the war could
